@@ -4,9 +4,13 @@ import ProductCard from "../components/ProductCard";
 import SummaryCard from "../components/SummaryCard";
 
 const PRODUCTS = [
-  { id: "cake", name: "เค้กเนยสด", price: 250 },
-  { id: "cookie", name: "คุกกี้เนย", price: 120 },
-  { id: "brownie", name: "บราวนี่", price: 150 },
+  { id: "milk-cake", name: "เค้กนมสด", price: 220 },
+  { id: "cream-cake", name: "เค้กครีม", price: 200 },
+  { id: "jam-cake", name: "เค้กแยม", price: 200 },
+  { id: "cornflake-190", name: "คุกกี้คอร์นเฟลก 190 กรัม", price: 100 },
+  { id: "cornflake-280", name: "คุกกี้คอร์นเฟลก 280 กรัม", price: 150 },
+  { id: "grain-190", name: "คุกกี้ธัญพืช 190 กรัม", price: 100 },
+  { id: "grain-280", name: "คุกกี้ธัญพืช 280 กรัม", price: 150 },
 ];
 const field = "mt-2 h-12 w-full rounded-lg border border-ink/30 px-3";
 const primary = "mt-4 h-14 w-full rounded-full bg-berry text-lg text-white";
